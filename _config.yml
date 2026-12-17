@@ -18,11 +18,11 @@
 ##############################
 text_skin: default # "default" (default), "dark", "forest", "ocean", "chocolate", "orange"
 highlight_theme: default # "default" (default), "tomorrow", "tomorrow-night", "tomorrow-night-eighties", "tomorrow-night-blue", "tomorrow-night-bright"
-url     : # the base hostname & protocol for your site e.g. https://www.someone.com
+url     : https://weitong.github.io
 baseurl : # does not include hostname
-title   : Your Site Title
+title   : Wei Tong · 仝伟 — Nanjing University
 description: > # this means to ignore newlines until "Language & timezone"
-  Your Site Description
+  Academic profile and publications of Wei Tong, Software Institute, Nanjing University.
 
 
 ## => Language and Timezone
@@ -35,10 +35,10 @@ timezone: # see https://en.wikipedia.org/wiki/List_of_tz_database_time_zones for
 ##############################
 author:
   type      : # "person" (default), "organization"
-  name      : Your Name
+  name      : Wei Tong
   url       :
   avatar    : # path or url of avatar image (square)
-  bio       : I am an amazing person.
+  bio       : Assistant Professor, Software Institute, Nanjing University.
   email     :
   facebook  : # "user_name" the last part of your profile url, e.g. https://www.facebook.com/user_name
   twitter   : # "user_name" the last part of your profile url, e.g. https://twitter.com/user_name
@@ -55,7 +55,7 @@ author:
 
 ## => GitHub Repository (if the site is hosted by GitHub)
 ##############################
-repository: user_name/repo_name
+repository: weitong/weitong.github.io
 repository_tree: master
 
 
@@ -184,6 +184,33 @@ highlighter : rouge
 permalink   : date
 
 exclude:
+  # Keep the theme examples in Git but out of the public academic website.
+  - _posts
+  - 404.html
+  - about.md
+  - archive.html
+  - docker
+  - Dockerfile.dev
+  - favicon.ico
+  - screenshot.jpg
+  - tools
+  - assets/android-chrome-192x192.png
+  - assets/android-chrome-512x512.png
+  - assets/apple-touch-icon.png
+  - assets/browserconfig.xml
+  - assets/css
+  - assets/favicon-16x16.png
+  - assets/favicon-32x32.png
+  - assets/favicon.ico
+  - assets/images
+  - assets/mstile-144x144.png
+  - assets/mstile-150x150.png
+  - assets/mstile-310x150.png
+  - assets/mstile-310x310.png
+  - assets/mstile-70x70.png
+  - assets/safari-pinned-tab.svg
+  - assets/search.js
+  - assets/site.webmanifest
   - CHANGELOG.md
   - HOW_TO_RELEASE.md
   - Gemfile
@@ -219,7 +246,4 @@ defaults:
 ## => Plugins
 ##############################
 plugins:
-  - jekyll-feed
-  - jekyll-paginate
   - jekyll-sitemap
-  - jemoji
