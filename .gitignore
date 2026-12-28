@@ -1,27 +1,20 @@
-*~
-~*
-*.diff
-*.patch
-*.bak
+# Local editor and system files
 .DS_Store
+/.vscode/
+*~
+*.bak
 *.swp
 *.swo
 *.log
 *.log.*
+*.diff
+*.patch
 
-/.vscode/
-
-node_modules/
-.sass-cache/
-
+# Local previews and build caches
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
 /.bundle/
-/vendor/bundle
-*.gem
-
-yarn.lock
-package-lock.json
-Gemfile.lock
-
-_site/
-.jekyll-metadata
-.jekyll-cache/
+/vendor/bundle/
+node_modules/
