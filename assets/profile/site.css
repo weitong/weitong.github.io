@@ -118,7 +118,6 @@ h2:not(.paper-title){letter-spacing:-.027em}
 /* Teaching, service and students */
 .courses,.service-list{margin-top:22px}
 .courses li,.service-list>div,.roster li{display:flex;align-items:baseline;gap:20px;justify-content:space-between}
-.courses li+li,.service-list>div+div,.roster li+li{border-top:1px solid var(--light)}
 .courses li{padding:13px 0;color:var(--muted);line-height:1.6}
 .courses li>span{white-space:nowrap}
 .courses h3,.service-list h3,.roster h3{color:var(--ink);font-weight:610;letter-spacing:-.013em;line-height:1.45}
