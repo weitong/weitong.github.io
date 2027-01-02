@@ -114,7 +114,6 @@ h2:not(.paper-title){letter-spacing:-.027em}
 .filters button{background:#f6f5f8;border:1px solid #e9e7ee;color:#4e495b;border-radius:5px;line-height:1.22;min-height:34px;padding:4px 12px}
 .filters button[aria-pressed=true]{color:white;background:var(--accent);border-color:var(--accent)}
 .filters button:hover{border-color:var(--accent)}
-#results{color:var(--muted);white-space:nowrap}
 /* Teaching, service and students */
 .courses,.service-list{margin-top:22px}
 .courses li,.service-list>div,.roster li{display:flex;align-items:baseline;gap:20px;justify-content:space-between}

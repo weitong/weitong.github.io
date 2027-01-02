@@ -13,14 +13,11 @@
 
   function filterPapers() {
     if (!filters.length) return;
-    let found=0;
     for (const row of paperList) {
       const match = topic==='all' || row.dataset.topics.split(' ').includes(topic);
       row.hidden = !match;
-      if(match) found++;
     }
     filters.forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.filter===topic));
-    $('#results').textContent=tr(found+(found===1?' paper':' papers'),found+' 篇');
   }
 
   function refreshLanguage() {
